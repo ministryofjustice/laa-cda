@@ -8,6 +8,13 @@ Add to `Gemfile`:
 gem 'laa-cda', git: 'https://github.com/ministryofjustice/laa-cda'
 ```
 
+This repository is internal, so Bundler needs GitHub credentials to fetch it:
+
+* Locally, authenticate git with GitHub, for example with `gh auth setup-git`.
+* In GitHub Actions, use [Octo STS](https://github.com/octo-sts/app) to get a short-lived token
+  and set `BUNDLE_GITHUB__COM=x-access-token:<token>`. Each consuming repository needs a trust
+  policy in [`.github/chainguard`](.github/chainguard).
+
 ## Configuration
 
 ```ruby
