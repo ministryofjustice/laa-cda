@@ -1,0 +1,22 @@
+version: 2
+updates:
+- package-ecosystem: bundler
+  directory: "/"
+  schedule:
+    interval: weekly
+    day: monday
+    time: "03:00"
+    timezone: Europe/London
+  cooldown:
+    default-days: 7
+  open-pull-requests-limit: 5
+- package-ecosystem: github-actions
+  directory: "/"
+  schedule:
+    interval: weekly
+    day: monday
+    time: "03:00"
+    timezone: Europe/London
+  cooldown:
+    default-days: 7
+  open-pull-requests-limit: 5
