@@ -1,0 +1,10 @@
+---
+# Allows GitHub Actions workflows in Claim-for-Crown-Court-Defence to read this
+# repository so that Bundler can install the gem. Used via octo-sts/action with
+# scope ministryofjustice/laa-cda and identity
+# ministryofjustice-Claim-for-Crown-Court-Defence.
+issuer: https://token.actions.githubusercontent.com
+subject_pattern: repo:ministryofjustice/Claim-for-Crown-Court-Defence:.*
+
+permissions:
+  contents: read
